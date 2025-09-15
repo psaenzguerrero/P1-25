@@ -16,23 +16,25 @@
                 <h1 class="text-2xl font-bold text-gray-800">PodoSalud</h1>
             </div>
             <nav class="hidden md:flex space-x-8">
-                <a href="index.html" class="text-gray-600 hover:text-blue-600">Inicio</a>
-                <a href="servicios.html" class="text-blue-600 font-medium">Servicios</a>
-                <a href="especialistas.html" class="text-gray-600 hover:text-blue-600">Especialistas</a>
-                <a href="blog.html" class="text-gray-600 hover:text-blue-600">Blog</a>
-                <a href="contacto.html" class="text-gray-600 hover:text-blue-600">Contacto</a>
+                <a href="index.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Inicio</a>
+                <a href="servicios.html" class="text-blue-600 font-medium border-b-2 border-blue-600 pb-1">Servicios</a>
+                <a href="especialistas.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Especialistas</a>
+                <a href="blog.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Blog</a>
+                <a href="contacto.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">Contacto</a>
             </nav>
-            <button class="md:hidden text-gray-600">
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
                 <i class="fas fa-bars text-2xl"></i>
             </button>
         </div>
         <!-- Mobile menu (hidden by default) -->
-        <div class="md:hidden hidden absolute top-16 left-0 w-full bg-white p-4 shadow-lg" id="mobile-menu">
-            <a href="index.html" class="block py-2 text-gray-600 hover:text-blue-600">Inicio</a>
-            <a href="servicios.html" class="block py-2 text-blue-600 font-medium">Servicios</a>
-            <a href="especialistas.html" class="block py-2 text-gray-600 hover:text-blue-600">Especialistas</a>
-            <a href="blog.html" class="block py-2 text-gray-600 hover:text-blue-600">Blog</a>
-            <a href="contacto.html" class="block py-2 text-gray-600 hover:text-blue-600">Contacto</a>
+        <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-white shadow-lg z-50">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Inicio</a>
+                <a href="servicios.html" class="block px-4 py-2 bg-blue-50 text-blue-600 font-medium rounded">Servicios</a>
+                <a href="especialistas.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Especialistas</a>
+                <a href="blog.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Blog</a>
+                <a href="contacto.html" class="block px-4 py-2 bg-blue-600 text-white text-center rounded-lg hover:bg-blue-700">Contacto</a>
+            </div>
         </div>
     </header>
 
@@ -57,7 +59,7 @@
                         </div>
                         <h3 class="text-xl font-semibold mb-3">Pie Diabético</h3>
                         <p class="text-gray-600 mb-4">Tratamiento especializado para prevenir y tratar complicaciones en pacientes con diabetes, incluyendo úlceras y problemas de circulación.</p>
-                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                        <button onclick="openServiceModal('pie-diabetico')" class="text-blue-600 font-medium hover:underline focus:outline-none">Saber más →</button>
                     </div>
                 </div>
 
@@ -70,7 +72,7 @@
                         </div>
                         <h3 class="text-xl font-semibold mb-3">Uñas Encarnadas</h3>
                         <p class="text-gray-600 mb-4">Tratamiento indoloro y eficaz para uñas encarnadas, con técnicas mínimamente invasivas y sin necesidad de cirugía en la mayoría de los casos.</p>
-                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                        <button onclick="openServiceModal('pie-diabetico')" class="text-blue-600 font-medium hover:underline focus:outline-none">Saber más →</button>
                     </div>
                 </div>
 
@@ -83,7 +85,7 @@
                         </div>
                         <h3 class="text-xl font-semibold mb-3">Estudio de la Marcha</h3>
                         <p class="text-gray-600 mb-4">Análisis biomecánico completo de la pisada para detectar problemas posturales y de marcha que puedan afectar a tus pies, rodillas o espalda.</p>
-                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                        <button onclick="openServiceModal('pie-diabetico')" class="text-blue-600 font-medium hover:underline focus:outline-none">Saber más →</button>
                     </div>
                 </div>
 
@@ -96,7 +98,7 @@
                         </div>
                         <h3 class="text-xl font-semibold mb-3">Quiropodia</h3>
                         <p class="text-gray-600 mb-4">Tratamiento completo de afecciones dérmicas como callos, durezas y helomas, realizado de forma indolora y con resultados inmediatos.</p>
-                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                        <button onclick="openServiceModal('pie-diabetico')" class="text-blue-600 font-medium hover:underline focus:outline-none">Saber más →</button>
                     </div>
                 </div>
 
@@ -109,7 +111,7 @@
                         </div>
                         <h3 class="text-xl font-semibold mb-3">Plantillas Personalizadas</h3>
                         <p class="text-gray-600 mb-4">Diseño y fabricación de plantillas ortopédicas a medida para corregir problemas posturales, de pisada o para mejorar el rendimiento deportivo.</p>
-                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                        <button onclick="openServiceModal('pie-diabetico')" class="text-blue-600 font-medium hover:underline focus:outline-none">Saber más →</button>
                     </div>
                 </div>
 
@@ -122,7 +124,7 @@
                         </div>
                         <h3 class="text-xl font-semibold mb-3">Podología Pediátrica</h3>
                         <p class="text-gray-600 mb-4">Atención especializada para los más pequeños, detectando y tratando problemas podológicos que puedan afectar a su desarrollo.</p>
-                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                        <button onclick="openServiceModal('pie-diabetico')" class="text-blue-600 font-medium hover:underline focus:outline-none">Saber más →</button>
                     </div>
                 </div>
             </div>
@@ -188,11 +190,221 @@
         </div>
     </footer>
 
+    <!-- Service Modals -->
+    <div id="service-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 id="modal-title" class="text-2xl font-bold"></h3>
+                    <button onclick="closeServiceModal()" class="text-gray-500 hover:text-gray-700 focus:outline-none">
+                        <i class="fas fa-times text-2xl"></i>
+                    </button>
+                </div>
+                <div id="modal-content" class="prose max-w-none">
+                    <!-- Content will be loaded here -->
+                </div>
+                <div class="mt-6 flex justify-end">
+                    <a href="contacto.html" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition duration-300">Solicitar Cita</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/34123456789?text=Hola,%20estoy%20interesado%20en%20saber%20más%20sobre%20sus%20servicios" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition duration-300 z-40">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-24 bg-blue-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-blue-700 transition duration-300 opacity-0 invisible z-40">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
     <script>
+        // Service data
+        const services = {
+            'pie-diabetico': {
+                title: 'Pie Diabético',
+                content: `
+                    <div class="mb-6">
+                        <img src="https://images.unsplash.com/photo-1551076805-eadcbe783ac0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Pie Diabético" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <p class="text-gray-700 mb-4">El pie diabético es una complicación común de la diabetes que puede provocar úlceras, infecciones y, en casos graves, amputación. Nuestro equipo de podólogos especializados ofrece un enfoque integral para el cuidado del pie diabético.</p>
+                        <h4 class="font-semibold text-lg mb-2">Nuestros servicios incluyen:</h4>
+                        <ul class="list-disc pl-5 mb-4 space-y-1">
+                            <li>Evaluación completa del riesgo de pie diabético</li>
+                            <li>Tratamiento de úlceras y heridas</li>
+                            <li>Asesoramiento sobre calzado adecuado</li>
+                            <li>Educación sobre el cuidado diario de los pies</li>
+                            <li>Tratamiento de callos y durezas</li>
+                            <li>Prevención de complicaciones</li>
+                        </ul>
+                        <p class="text-gray-700 mb-4">Recomendamos a los pacientes diabéticos realizar revisiones periódicas para prevenir complicaciones graves.</p>
+                    </div>
+                `
+            },
+            'unas-encarnadas': {
+                title: 'Uñas Encarnadas',
+                content: `
+                    <div class="mb-6">
+                        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Uñas Encarnadas" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <p class="text-gray-700 mb-4">Las uñas encarnadas pueden ser dolorosas y, si no se tratan correctamente, pueden provocar infecciones. Nuestros especialistas ofrecen tratamientos mínimamente invasivos para aliviar el dolor y solucionar el problema de forma definitiva.</p>
+                        <h4 class="font-semibold text-lg mb-2">Nuestro enfoque incluye:</h4>
+                        <ul class="list-disc pl-5 mb-4 space-y-1">
+                            <li>Evaluación completa de la uña afectada</li>
+                            <li>Tratamiento indoloro en consulta</li>
+                            <li>Técnicas de extracción suaves</li>
+                            <li>Orientación sobre el cuidado posterior</li>
+                            <li>Prevención de futuros problemas</li>
+                        </ul>
+                        <p class="text-gray-700">En la mayoría de los casos, el tratamiento se realiza en una sola sesión sin necesidad de cirugía.</p>
+                    </div>
+                `
+            },
+            'estudio-marcha': {
+                title: 'Estudio de la Marcha',
+                content: `
+                    <div class="mb-6">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Estudio de la Marcha" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <p class="text-gray-700 mb-4">Un estudio biomecánico completo de la marcha nos permite analizar cómo caminas y cómo esto puede estar afectando a tus pies, rodillas, caderas y espalda. Este análisis es fundamental para deportistas y personas con dolor crónico.</p>
+                        <h4 class="font-semibold text-lg mb-2">Beneficios del estudio:</h4>
+                        <ul class="list-disc pl-5 mb-4 space-y-1">
+                            <li>Análisis detallado de la pisada</li>
+                            <li>Detección de anomalías en la marcha</li>
+                            <li>Recomendaciones personalizadas</li>
+                            <li>Prevención de lesiones</li>
+                            <li>Mejora del rendimiento deportivo</li>
+                        </ul>
+                        <p class="text-gray-700">Basándonos en los resultados, podemos recomendar ejercicios específicos o plantillas personalizadas para corregir desequilibrios.</p>
+                    </div>
+                `
+            },
+            'quiropodia': {
+                title: 'Quiropodia',
+                content: `
+                    <div class="mb-6">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Quiropodia" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <p class="text-gray-700 mb-4">La quiropodia es un tratamiento podológico que consiste en la eliminación de callosidades, durezas y otras afecciones dérmicas de los pies. Este tratamiento es indoloro y proporciona un alivio inmediato.</p>
+                        <h4 class="font-semibold text-lg mb-2">Nuestros tratamientos incluyen:</h4>
+                        <ul class="list-disc pl-5 mb-4 space-y-1">
+                            <li>Eliminación de callos y durezas</li>
+                            <li>Tratamiento de helomas y tilomas</li>
+                            <li>Tratamiento de hiperqueratosis</li>
+                            <li>Tratamiento de grietas en los talones</li>
+                            <li>Hidratación y cuidado de la piel</li>
+                        </ul>
+                        <p class="text-gray-700">Recomendamos realizar este tratamiento periódicamente para mantener la salud de tus pies.</p>
+                    </div>
+                `
+            },
+            'plantillas-personalizadas': {
+                title: 'Plantillas Personalizadas',
+                content: `
+                    <div class="mb-6">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Plantillas Personalizadas" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <p class="text-gray-700 mb-4">Las plantillas personalizadas son una solución efectiva para corregir problemas de pisada, mejorar la postura y aliviar el dolor en pies, rodillas, caderas y espalda. Nuestras plantillas están diseñadas específicamente para tus necesidades.</p>
+                        <h4 class="font-semibold text-lg mb-2">Beneficios:</h4>
+                        <ul class="list-disc pl-5 mb-4 space-y-1">
+                            <li>Diseño personalizado según tu pisada</li>
+                            <li>Materiales de alta calidad y durabilidad</li>
+                            <li>Alivio del dolor en pies y articulaciones</n                            <li>Mejora del equilibrio y la postura</li>
+                            <li>Prevención de lesiones</li>
+                        </ul>
+                        <p class="text-gray-700">El proceso incluye un estudio biomecánico completo para garantizar los mejores resultados.</p>
+                    </div>
+                `
+            },
+            'podologia-pediatrica': {
+                title: 'Podología Pediátrica',
+                content: `
+                    <div class="mb-6">
+                        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Podología Pediátrica" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <p class="text-gray-700 mb-4">La podología pediátrica se enfoca en la prevención, diagnóstico y tratamiento de problemas en los pies de los niños. Una detección temprana puede prevenir problemas futuros en su desarrollo.</p>
+                        <h4 class="font-semibold text-lg mb-2">Servicios para niños:</h4>
+                        <ul class="list-disc pl-5 mb-4 space-y-1">
+                            <li>Revisión de la marcha infantil</li>
+                            <li>Tratamiento de papilomas y hongos</li>
+                            <li>Orientación sobre calzado adecuado</li>
+                            <li>Tratamiento de alteraciones en la pisada</li>
+                            <li>Seguimiento del desarrollo podológico</li>
+                        </ul>
+                        <p class="text-gray-700">Recomendamos una revisión anual a partir de los 3-4 años o antes si se observa alguna anomalía.</p>
+                    </div>
+                `
+            }
+        };
+
         // Mobile menu toggle
-        document.querySelector('button').addEventListener('click', function() {
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
             const mobileMenu = document.getElementById('mobile-menu');
-            mobileMenu.classList.toggle('hidden');
+            
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                // Close mobile menu when clicking outside
+                document.addEventListener('click', function(e) {
+                    if (!mobileMenu.contains(e.target) && e.target !== mobileMenuButton) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            }
+
+            // Back to Top Button
+            const backToTopButton = document.getElementById('back-to-top');
+            
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.remove('opacity-0', 'invisible');
+                    backToTopButton.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopButton.classList.remove('opacity-100', 'visible');
+                    backToTopButton.classList.add('opacity-0', 'invisible');
+                }
+            });
+
+            backToTopButton.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Service Modal Functions
+        function openServiceModal(serviceId) {
+            const modal = document.getElementById('service-modal');
+            const title = document.getElementById('modal-title');
+            const content = document.getElementById('modal-content');
+            
+            if (services[serviceId]) {
+                title.textContent = services[serviceId].title;
+                content.innerHTML = services[serviceId].content;
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeServiceModal() {
+            const modal = document.getElementById('service-modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside content
+        document.getElementById('service-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeServiceModal();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeServiceModal();
+            }
         });
     </script>
 </body>

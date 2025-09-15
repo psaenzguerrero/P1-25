@@ -52,30 +52,55 @@
                 <div class="w-full md:w-1/2 px-4 mb-8 md:mb-0">
                     <div class="bg-white rounded-lg shadow-md p-8">
                         <h2 class="text-2xl font-bold mb-6">Envíanos un mensaje</h2>
-                        <form>
-                            <div class="mb-4">
+                        <div id="form-message" class="hidden p-4 mb-6 rounded-lg"></div>
+                        <form id="contact-form" class="space-y-4">
+                            <div class="form-group">
                                 <label class="block text-gray-700 text-sm font-bold mb-2" for="name">
                                     Nombre completo *
                                 </label>
-                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="name" type="text" placeholder="Tu nombre" required>
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" 
+                                       id="name" 
+                                       name="name"
+                                       type="text" 
+                                       placeholder="Tu nombre" 
+                                       required
+                                       minlength="2"
+                                       maxlength="100">
+                                <div class="text-red-500 text-sm mt-1 hidden" id="name-error"></div>
                             </div>
-                            <div class="mb-4">
+                            <div class="form-group">
                                 <label class="block text-gray-700 text-sm font-bold mb-2" for="email">
                                     Correo electrónico *
                                 </label>
-                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="email" type="email" placeholder="tu@email.com" required>
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" 
+                                       id="email" 
+                                       name="email"
+                                       type="email" 
+                                       placeholder="tu@email.com" 
+                                       required
+                                       pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                                <div class="text-red-500 text-sm mt-1 hidden" id="email-error"></div>
                             </div>
-                            <div class="mb-4">
+                            <div class="form-group">
                                 <label class="block text-gray-700 text-sm font-bold mb-2" for="phone">
                                     Teléfono
                                 </label>
-                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="phone" type="tel" placeholder="+34 600 000 000">
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" 
+                                       id="phone" 
+                                       name="phone"
+                                       type="tel" 
+                                       placeholder="+34 600 000 000"
+                                       pattern="^[0-9+\s-]{9,20}$">
+                                <div class="text-gray-500 text-sm mt-1">Formato: +34 600 000 000</div>
+                                <div class="text-red-500 text-sm mt-1 hidden" id="phone-error"></div>
                             </div>
-                            <div class="mb-4">
+                            <div class="form-group">
                                 <label class="block text-gray-700 text-sm font-bold mb-2" for="service">
                                     Servicio de interés
                                 </label>
-                                <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="service">
+                                <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" 
+                                        id="service" 
+                                        name="service">
                                     <option value="">Selecciona un servicio</option>
                                     <option value="diabetic">Pie Diabético</option>
                                     <option value="nails">Uñas Encarnadas</option>
@@ -83,18 +108,42 @@
                                     <option value="sports">Podología Deportiva</option>
                                     <option value="children">Podología Pediátrica</option>
                                     <option value="orthotics">Plantillas Personalizadas</option>
+                                    <option value="other">Otro</option>
                                 </select>
+                                <div class="text-red-500 text-sm mt-1 hidden" id="service-error"></div>
                             </div>
-                            <div class="mb-6">
+                            <div class="form-group hidden" id="other-service-container">
+                                <label class="block text-gray-700 text-sm font-bold mb-2" for="other-service">
+                                    Especifica el servicio
+                                </label>
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" 
+                                       id="other-service" 
+                                       name="other_service"
+                                       type="text" 
+                                       placeholder="Describe el servicio que necesitas">
+                            </div>
+                            <div class="form-group">
                                 <label class="block text-gray-700 text-sm font-bold mb-2" for="message">
                                     Mensaje *
                                 </label>
-                                <textarea class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600 h-32" id="message" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                <textarea class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600 h-32" 
+                                          id="message" 
+                                          name="message" 
+                                          placeholder="Escribe tu mensaje aquí..." 
+                                          required
+                                          minlength="10"
+                                          maxlength="1000"></textarea>
+                                <div class="text-red-500 text-sm mt-1 hidden" id="message-error"></div>
                             </div>
                             <div class="flex items-center justify-between">
-                                <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full focus:outline-none focus:shadow-outline transition duration-300" type="submit">
-                                    Enviar mensaje
+                                <button id="submit-button" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full focus:outline-none focus:shadow-outline transition duration-300 flex items-center" type="submit">
+                                    <span>Enviar mensaje</span>
+                                    <svg id="loading-spinner" class="animate-spin -mr-1 ml-2 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                    </svg>
                                 </button>
+                                <p class="text-sm text-gray-600">* Campos obligatorios</p>
                             </div>
                         </form>
                     </div>
@@ -264,18 +313,144 @@
         </div>
     </footer>
 
+    <!-- JavaScript -->
     <script>
-        // Mobile menu toggle
-        document.querySelector('button').addEventListener('click', function() {
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('#mobile-menu-button');
             const mobileMenu = document.getElementById('mobile-menu');
-            mobileMenu.classList.toggle('hidden');
-        });
+            
+            mobileMenuButton.addEventListener('click', function(e) {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+            });
 
-        // Form submission
-        document.querySelector('form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('¡Gracias por tu mensaje! Nos pondremos en contacto contigo lo antes posible.');
-            this.reset();
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!mobileMenu.contains(e.target) && e.target !== mobileMenuButton) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+
+            const contactForm = document.getElementById('contact-form');
+            const formMessage = document.getElementById('form-message');
+            const submitButton = document.getElementById('submit-button');
+            const loadingSpinner = document.getElementById('loading-spinner');
+            const serviceSelect = document.getElementById('service');
+            const otherServiceContainer = document.getElementById('other-service-container');
+
+            // Toggle other service input
+            if (serviceSelect) {
+                serviceSelect.addEventListener('change', function() {
+                    if (this.value === 'other') {
+                        otherServiceContainer.classList.remove('hidden');
+                        document.getElementById('other-service').setAttribute('required', 'required');
+                    } else {
+                        otherServiceContainer.classList.add('hidden');
+                        document.getElementById('other-service').removeAttribute('required');
+                    }
+                });
+            }
+
+            // Form submission
+            if (contactForm) {
+                contactForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    // Reset previous errors
+                    document.querySelectorAll('.text-red-500').forEach(el => {
+                        el.classList.add('hidden');
+                    });
+                    document.querySelectorAll('input, textarea, select').forEach(el => {
+                        el.classList.remove('border-red-500');
+                    });
+                    
+                    // Validate form
+                    let isValid = true;
+                    const formData = new FormData(contactForm);
+                    
+                    // Simple validation example
+                    if (!formData.get('name') || formData.get('name').trim().length < 2) {
+                        showError('name', 'Por favor, introduce tu nombre completo');
+                        isValid = false;
+                    }
+                    
+                    if (!formData.get('email') || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.get('email'))) {
+                        showError('email', 'Por favor, introduce un correo electrónico válido');
+                        isValid = false;
+                    }
+                    
+                    if (formData.get('phone') && !/^[0-9+\s-]{9,20}$/.test(formData.get('phone'))) {
+                        showError('phone', 'Por favor, introduce un número de teléfono válido');
+                        isValid = false;
+                    }
+                    
+                    if (!formData.get('message') || formData.get('message').trim().length < 10) {
+                        showError('message', 'Por favor, escribe un mensaje más detallado (mínimo 10 caracteres)');
+                        isValid = false;
+                    }
+                    
+                    if (!isValid) {
+                        showMessage('Por favor, corrige los errores en el formulario', 'error');
+                        return;
+                    }
+                    
+                    // If validation passes, submit the form
+                    try {
+                        // Show loading state
+                        submitButton.disabled = true;
+                        loadingSpinner.classList.remove('hidden');
+                        submitButton.querySelector('span').textContent = 'Enviando...';
+                        
+                        // Simulate form submission (replace with actual fetch/axios call)
+                        await new Promise(resolve => setTimeout(resolve, 1500));
+                        
+                        // Show success message
+                        showMessage('¡Mensaje enviado con éxito! Nos pondremos en contacto contigo pronto.', 'success');
+                        contactForm.reset();
+                        
+                        // Scroll to success message
+                        formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        
+                    } catch (error) {
+                        console.error('Error submitting form:', error);
+                        showMessage('Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo más tarde.', 'error');
+                    } finally {
+                        // Reset button state
+                        submitButton.disabled = false;
+                        loadingSpinner.classList.add('hidden');
+                        submitButton.querySelector('span').textContent = 'Enviar mensaje';
+                    }
+                });
+            }
+            
+            // Helper function to show error messages
+            function showError(field, message) {
+                const errorElement = document.getElementById(`${field}-error`);
+                const inputElement = document.getElementById(field);
+                
+                if (errorElement && inputElement) {
+                    errorElement.textContent = message;
+                    errorElement.classList.remove('hidden');
+                    inputElement.classList.add('border-red-500');
+                    inputElement.focus();
+                }
+            }
+            
+            // Helper function to show messages
+            function showMessage(message, type) {
+                if (!formMessage) return;
+                formMessage.textContent = message;
+                formMessage.className = `p-4 mb-6 rounded-lg ${type === 'error' ? 'bg-red-100 text-red-700' : 'bg-green-100 text-green-700'}`;
+                formMessage.classList.remove('hidden');
+            }
+            
+            // Close message when clicking on it
+            if (formMessage) {
+                formMessage.addEventListener('click', function() {
+                    this.classList.add('hidden');
+                });
+            }
         });
     </script>
 </body>

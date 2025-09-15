@@ -16,15 +16,25 @@
                 <h1 class="text-2xl font-bold text-gray-800">PodoSalud</h1>
             </div>
             <nav class="hidden md:flex space-x-8">
-                <a href="index.html" class="text-blue-600 font-medium">Inicio</a>
-                <a href="servicios.html" class="text-gray-600 hover:text-blue-600">Servicios</a>
-                <a href="especialistas.html" class="text-gray-600 hover:text-blue-600">Especialistas</a>
-                <a href="blog.html" class="text-gray-600 hover:text-blue-600">Blog</a>
-                <a href="contacto.html" class="text-gray-600 hover:text-blue-600">Contacto</a>
+                <a href="index.html" class="text-blue-600 font-medium border-b-2 border-blue-600 pb-1">Inicio</a>
+                <a href="servicios.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Servicios</a>
+                <a href="especialistas.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Especialistas</a>
+                <a href="blog.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Blog</a>
+                <a href="contacto.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">Contacto</a>
             </nav>
-            <button class="md:hidden text-gray-600">
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
                 <i class="fas fa-bars text-2xl"></i>
             </button>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-white shadow-lg z-50">
+                <div class="px-4 py-2 space-y-2">
+                    <a href="index.html" class="block px-4 py-2 text-blue-600 font-medium">Inicio</a>
+                    <a href="servicios.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Servicios</a>
+                    <a href="especialistas.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Especialistas</a>
+                    <a href="blog.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Blog</a>
+                    <a href="contacto.html" class="block px-4 py-2 bg-blue-600 text-white text-center rounded-lg hover:bg-blue-700">Contacto</a>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -33,7 +43,7 @@
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-4xl md:text-5xl font-bold mb-6">Cuidamos de tus pies</h2>
             <p class="text-xl mb-8 max-w-2xl mx-auto">Expertos en el diagnóstico y tratamiento de afecciones del pie y tobillo</p>
-            <a href="contacto.html" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">Pedir Cita</a>
+            <a href="contacto.html#formulario-cita" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105">Pedir Cita</a>
         </div>
     </section>
 
@@ -164,9 +174,19 @@
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl font-bold mb-6">¿Necesitas una cita?</h2>
             <p class="text-xl mb-8 max-w-2xl mx-auto">No dejes que los problemas en tus pies afecten tu calidad de vida. Agenda una cita con nuestros especialistas.</p>
-            <a href="contacto.html" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">Solicitar Cita</a>
+            <a href="contacto.html#formulario-cita" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105">Solicitar Cita</a>
         </div>
     </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/34123456789?text=Hola,%20estoy%20interesado%20en%20solicitar%20una%20cita" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition duration-300 z-40">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-24 bg-blue-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-blue-700 transition duration-300 opacity-0 invisible z-40">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
     <!-- Footer -->
     <footer class="bg-gray-900 text-white py-12">
@@ -231,6 +251,59 @@
             nav.classList.toggle('bg-white');
             nav.classList.toggle('p-4');
             nav.classList.toggle('shadow-lg');
+        });
+    </script>
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && e.target !== mobileMenuButton) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Back to Top Button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
         });
     </script>
 </body>
