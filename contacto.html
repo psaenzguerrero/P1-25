@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Clínica de Podología</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-foot text-3xl text-blue-600 mr-3"></i>
+                <h1 class="text-2xl font-bold text-gray-800">PodoSalud</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-600 hover:text-blue-600">Inicio</a>
+                <a href="servicios.html" class="text-gray-600 hover:text-blue-600">Servicios</a>
+                <a href="especialistas.html" class="text-gray-600 hover:text-blue-600">Especialistas</a>
+                <a href="blog.html" class="text-gray-600 hover:text-blue-600">Blog</a>
+                <a href="contacto.html" class="text-blue-600 font-medium">Contacto</a>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile menu (hidden by default) -->
+        <div class="md:hidden hidden absolute top-16 left-0 w-full bg-white p-4 shadow-lg" id="mobile-menu">
+            <a href="index.html" class="block py-2 text-gray-600 hover:text-blue-600">Inicio</a>
+            <a href="servicios.html" class="block py-2 text-gray-600 hover:text-blue-600">Servicios</a>
+            <a href="especialistas.html" class="block py-2 text-gray-600 hover:text-blue-600">Especialistas</a>
+            <a href="blog.html" class="block py-2 text-gray-600 hover:text-blue-600">Blog</a>
+            <a href="contacto.html" class="block py-2 text-blue-600 font-medium">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="bg-blue-600 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">Contacto</h1>
+            <p class="text-xl">Estamos aquí para ayudarte. Contáctanos para cualquier consulta o para solicitar una cita.</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row -mx-4">
+                <!-- Contact Form -->
+                <div class="w-full md:w-1/2 px-4 mb-8 md:mb-0">
+                    <div class="bg-white rounded-lg shadow-md p-8">
+                        <h2 class="text-2xl font-bold mb-6">Envíanos un mensaje</h2>
+                        <form>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-bold mb-2" for="name">
+                                    Nombre completo *
+                                </label>
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="name" type="text" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-bold mb-2" for="email">
+                                    Correo electrónico *
+                                </label>
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="email" type="email" placeholder="tu@email.com" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-bold mb-2" for="phone">
+                                    Teléfono
+                                </label>
+                                <input class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="phone" type="tel" placeholder="+34 600 000 000">
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 text-sm font-bold mb-2" for="service">
+                                    Servicio de interés
+                                </label>
+                                <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600" id="service">
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="diabetic">Pie Diabético</option>
+                                    <option value="nails">Uñas Encarnadas</option>
+                                    <option value="gait">Estudio de la Marcha</option>
+                                    <option value="sports">Podología Deportiva</option>
+                                    <option value="children">Podología Pediátrica</option>
+                                    <option value="orthotics">Plantillas Personalizadas</option>
+                                </select>
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 text-sm font-bold mb-2" for="message">
+                                    Mensaje *
+                                </label>
+                                <textarea class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600 h-32" id="message" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full focus:outline-none focus:shadow-outline transition duration-300" type="submit">
+                                    Enviar mensaje
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="w-full md:w-1/2 px-4">
+                    <div class="bg-gray-50 rounded-lg p-8 h-full">
+                        <h2 class="text-2xl font-bold mb-6">Información de contacto</h2>
+                        
+                        <div class="mb-8">
+                            <h3 class="text-lg font-semibold mb-4">Horario de atención</h3>
+                            <ul class="space-y-2">
+                                <li class="flex justify-between border-b border-gray-200 pb-2">
+                                    <span class="text-gray-600">Lunes - Viernes</span>
+                                    <span class="font-medium">9:00 - 20:00</span>
+                                </li>
+                                <li class="flex justify-between border-b border-gray-200 pb-2">
+                                    <span class="text-gray-600">Sábado</span>
+                                    <span class="font-medium">10:00 - 14:00</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-gray-600">Domingo</span>
+                                    <span class="font-medium">Cerrado</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-8">
+                            <h3 class="text-lg font-semibold mb-4">Ubicación</h3>
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4 mt-1">
+                                    <i class="fas fa-map-marker-alt text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-700">Calle Ejemplo, 123</p>
+                                    <p class="text-gray-700">28001 Madrid, España</p>
+                                    <a href="#" class="text-blue-600 hover:underline mt-2 inline-block">Ver en el mapa →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-8">
+                            <h3 class="text-lg font-semibold mb-4">Contacto directo</h3>
+                            <ul class="space-y-4">
+                                <li class="flex items-center">
+                                    <div class="bg-blue-100 rounded-full w-10 h-10 flex items-center justify-center text-blue-600 mr-4">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-600 text-sm">Llámanos</p>
+                                        <a href="tel:+34912345678" class="text-gray-800 font-medium">+34 912 345 678</a>
+                                    </div>
+                                </li>
+                                <li class="flex items-center">
+                                    <div class="bg-blue-100 rounded-full w-10 h-10 flex items-center justify-center text-blue-600 mr-4">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-600 text-sm">Correo electrónico</p>
+                                        <a href="mailto:info@podosalud.com" class="text-gray-800 font-medium">info@podosalud.com</a>
+                                    </div>
+                                </li>
+                                <li class="flex items-center">
+                                    <div class="bg-blue-100 rounded-full w-10 h-10 flex items-center justify-center text-blue-600 mr-4">
+                                        <i class="fas fa-calendar-alt"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-600 text-sm">Cita previa</p>
+                                        <a href="#" class="text-blue-600 font-medium hover:underline">Solicitar cita online</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="text-lg font-semibold mb-4">Síguenos</h3>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-blue-600 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-blue-400 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-blue-500 transition duration-300">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-pink-600 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-pink-700 transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-blue-700 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-blue-800 transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.076101216669!2d-3.703790423814426!3d40.41677547133419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42287e41a7f2e81%3A0x5c5c1c6d3b5f5e1f!2sPuerta%20del%20Sol%2C%20Madrid%2C%20Spain!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-blue-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">¿Necesitas ayuda inmediata?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Si tienes una emergencia o necesitas atención urgente, no dudes en llamarnos.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="tel:+34912345678" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">
+                    <i class="fas fa-phone-alt mr-2"></i> Llamar ahora
+                </a>
+                <a href="#" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:bg-opacity-10 transition duration-300">
+                    <i class="fas fa-calendar-alt mr-2"></i> Pedir cita online
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">PodoSalud</h3>
+                    <p class="text-gray-400">Cuidamos de tus pies con la máxima profesionalidad y dedicación.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-white">Servicios</a></li>
+                        <li><a href="especialistas.html" class="text-gray-400 hover:text-white">Especialistas</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-white">Blog</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-white">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>Calle Ejemplo 123, Ciudad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2"></i>
+                            <span>+34 912 345 678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>info@podosalud.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Horario</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lunes - Viernes: 9:00 - 20:00</li>
+                        <li>Sábado: 10:00 - 14:00</li>
+                        <li>Domingo: Cerrado</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 PodoSalud. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por tu mensaje! Nos pondremos en contacto contigo lo antes posible.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

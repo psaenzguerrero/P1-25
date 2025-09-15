@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Servicios - Clínica de Podología</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-foot text-3xl text-blue-600 mr-3"></i>
+                <h1 class="text-2xl font-bold text-gray-800">PodoSalud</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-600 hover:text-blue-600">Inicio</a>
+                <a href="servicios.html" class="text-blue-600 font-medium">Servicios</a>
+                <a href="especialistas.html" class="text-gray-600 hover:text-blue-600">Especialistas</a>
+                <a href="blog.html" class="text-gray-600 hover:text-blue-600">Blog</a>
+                <a href="contacto.html" class="text-gray-600 hover:text-blue-600">Contacto</a>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile menu (hidden by default) -->
+        <div class="md:hidden hidden absolute top-16 left-0 w-full bg-white p-4 shadow-lg" id="mobile-menu">
+            <a href="index.html" class="block py-2 text-gray-600 hover:text-blue-600">Inicio</a>
+            <a href="servicios.html" class="block py-2 text-blue-600 font-medium">Servicios</a>
+            <a href="especialistas.html" class="block py-2 text-gray-600 hover:text-blue-600">Especialistas</a>
+            <a href="blog.html" class="block py-2 text-gray-600 hover:text-blue-600">Blog</a>
+            <a href="contacto.html" class="block py-2 text-gray-600 hover:text-blue-600">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="bg-blue-600 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">Nuestros Servicios</h1>
+            <p class="text-xl">Descubre todos los tratamientos especializados que ofrecemos para el cuidado de tus pies</p>
+        </div>
+    </div>
+
+    <!-- Services Grid -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1551076805-eadcbe783ac0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="p-6">
+                        <div class="text-blue-600 text-3xl mb-3">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Pie Diabético</h3>
+                        <p class="text-gray-600 mb-4">Tratamiento especializado para prevenir y tratar complicaciones en pacientes con diabetes, incluyendo úlceras y problemas de circulación.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="p-6">
+                        <div class="text-blue-600 text-3xl mb-3">
+                            <i class="fas fa-toe"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Uñas Encarnadas</h3>
+                        <p class="text-gray-600 mb-4">Tratamiento indoloro y eficaz para uñas encarnadas, con técnicas mínimamente invasivas y sin necesidad de cirugía en la mayoría de los casos.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="p-6">
+                        <div class="text-blue-600 text-3xl mb-3">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Estudio de la Marcha</h3>
+                        <p class="text-gray-600 mb-4">Análisis biomecánico completo de la pisada para detectar problemas posturales y de marcha que puedan afectar a tus pies, rodillas o espalda.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="p-6">
+                        <div class="text-blue-600 text-3xl mb-3">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Quiropodia</h3>
+                        <p class="text-gray-600 mb-4">Tratamiento completo de afecciones dérmicas como callos, durezas y helomas, realizado de forma indolora y con resultados inmediatos.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="p-6">
+                        <div class="text-blue-600 text-3xl mb-3">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Plantillas Personalizadas</h3>
+                        <p class="text-gray-600 mb-4">Diseño y fabricación de plantillas ortopédicas a medida para corregir problemas posturales, de pisada o para mejorar el rendimiento deportivo.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo 1600334129128-685c5582fd35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="p-6">
+                        <div class="text-blue-600 text-3xl mb-3">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Podología Pediátrica</h3>
+                        <p class="text-gray-600 mb-4">Atención especializada para los más pequeños, detectando y tratando problemas podológicos que puedan afectar a su desarrollo.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Saber más →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-blue-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">¿Necesitas ayuda con algún problema en los pies?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Nuestros especialistas están listos para ayudarte a recuperar tu bienestar.</p>
+            <a href="contacto.html" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">Solicitar Cita</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">PodoSalud</h3>
+                    <p class="text-gray-400">Cuidamos de tus pies con la máxima profesionalidad y dedicación.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Inicio</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-white">Servicios</a></li>
+                        <li><a href="especialistas.html" class="text-gray-400 hover:text-white">Especialistas</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-white">Blog</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-white">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>Calle Ejemplo 123, Ciudad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2"></i>
+                            <span>+34 912 345 678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>info@podosalud.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Horario</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lunes - Viernes: 9:00 - 20:00</li>
+                        <li>Sábado: 10:00 - 14:00</li>
+                        <li>Domingo: Cerrado</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 PodoSalud. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
